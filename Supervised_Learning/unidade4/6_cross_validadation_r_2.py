@@ -1,28 +1,28 @@
-from src.utils import load_sales_clean_dataset
-from sklearn.linear_model import LinearRegression
-# Import the necessary modules
-from ____.____ import ____, ____
+import numpy as np
+from src.utils import processing_all_features_sales_clean
 
-sales_df = load_sales_clean_dataset()
-# Create X and y arrays
-X = sales_df["radio"].values.reshape(-1, 1)
-y = sales_df["sales"].values
+def compute_RSS(predictions,y):
+    sub_square = np.square(predictions-y)
+    RSS = np.sum(sub_square)
+    return RSS
+def compute_MSE(predictions,y):
+    MSE= np.mean(np.square(predictions - y))
+    return MSE
+def compute_RMSE(predictions,y):
+    RMSE = np.sqrt(compute_MSE(predictions, y))
+    return RMSE
+def compute_R_squared(predictions,y):
+    RSS = compute_RSS(predictions, y)
+    TSS = np.sum(np.square(y - np.mean(y)))
+    r_squared = 1 - (RSS / TSS)
+    return r_squared
 
 
-#Create a KFold object
-kf = ____(n_splits=____, shuffle=____, random_state=5)
+X,y,predictions = processing_all_features_sales_clean()
 
-reg = LinearRegression()
 
-# Compute 6-fold cross-validation scores
-cv_scores = ____(____, ____, ____, cv=____)
-
-# Print cv_scores
-print(____)
-
-# Print the mean
-print(___(__))
-
-# Print the standard deviation
-print(___(__))
+print("RSS: {}".format(compute_RSS(predictions,y)))
+print("MSE: {}".format(compute_MSE(predictions,y)))
+print("RMSE: {}".format(compute_RMSE(predictions,y)))
+print("R^2: {}".format(compute_R_squared(predictions,y)))
 

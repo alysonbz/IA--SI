@@ -4,7 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d3792958-b6c1-47bd-8ecc-329f35c7c8a5" name="Changes" comment="AV2" />
+    <list default="true" id="d3792958-b6c1-47bd-8ecc-329f35c7c8a5" name="Changes" comment="AV2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AV2/AV2.md" beforeDir="false" afterPath="$PROJECT_DIR$/AV2/AV2.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AV2/trabahoq.py" beforeDir="false" afterPath="$PROJECT_DIR$/AV2/trabahoq.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/1_create_features.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/1_create_features.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/2_build_regression.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/2_build_regression.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/3_visualize_predictions.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/3_visualize_predictions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/4_fit_prediction.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/4_fit_prediction.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/6_cross_validadation_r_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/6_cross_validadation_r_2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/7_ridge_regularization.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/7_ridge_regularization.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/8_lasso_regression.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/8_lasso_regression.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade4/9_manual_ cross_validation.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade4/9_manual_ cross_validation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/1_confusion_matrix.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/1_confusion_matrix.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/3_logistic_regression.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/3_logistic_regression.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/4_roc_curve.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/4_roc_curve.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/5_auc.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/5_auc.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/6_hyperparam_tuning_grid_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/6_hyperparam_tuning_grid_search.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Supervised_Learning/unidade5/7_hyperparam_tunig_random_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/Supervised_Learning/unidade5/7_hyperparam_tunig_random_search.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/1_Clustering_2D_points.py" beforeDir="false" afterPath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/1_Clustering_2D_points.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/2_inertia.py" beforeDir="false" afterPath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/2_inertia.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/3_crosstab.py" beforeDir="false" afterPath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/3_crosstab.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/3b_cluster_fish.py" beforeDir="false" afterPath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/3b_cluster_fish.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/4_pipeline.py" beforeDir="false" afterPath="$PROJECT_DIR$/Unsupervised_Learning/unidade6/4_pipeline.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -25,102 +48,116 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;antonioerick2&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/alysonbz/IA--SI&quot;,
+    &quot;accountId&quot;: &quot;fd209943-91b8-4d79-987a-001846759097&quot;
+  }
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0002692593842208" />
-      <entry key="MS500" value="1.5898301289673016" />
-      <entry key="S2" value="4.54358317680683" />
-      <entry key="S5" value="6.300109692674487" />
-      <entry key="S10" value="7.098610656309116" />
-      <entry key="S30" value="9.767744245895233" />
-      <entry key="S60" value="15.319075630426545" />
-      <entry key="M2" value="22.231965968304873" />
-      <entry key="M5" value="31.60524506968739" />
-      <entry key="M10" value="39.695450620415606" />
-      <entry key="M15" value="44.11924397407146" />
-      <entry key="M30" value="50.052366034389316" />
-      <entry key="H1" value="53.88944505925377" />
-      <entry key="H2" value="56.200968095131785" />
-      <entry key="H4" value="57.52048062116467" />
-      <entry key="D1" value="58.73998266704747" />
-      <entry key="W1" value="58.96248908744443" />
+      <entry key="MS100" value="1.0000000166488758" />
+      <entry key="MS500" value="1.0287871648716707" />
+      <entry key="S2" value="1.927197748606388" />
+      <entry key="S5" value="3.9118053047591412" />
+      <entry key="S10" value="5.715498086296756" />
+      <entry key="S30" value="9.223564261312736" />
+      <entry key="S60" value="12.272039856882463" />
+      <entry key="M2" value="15.193010985729288" />
+      <entry key="M5" value="18.857690145488814" />
+      <entry key="M10" value="21.228520434014705" />
+      <entry key="M15" value="22.286524269604566" />
+      <entry key="M30" value="23.529845577490523" />
+      <entry key="H1" value="24.32732746198651" />
+      <entry key="H2" value="27.366258535823793" />
+      <entry key="H4" value="39.81660159570977" />
+      <entry key="D1" value="86.74391458861211" />
+      <entry key="W1" value="103.74365734552629" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S2" value="1.847415863591701E-83" />
+      <entry key="S5" value="1.1228368206219295E-33" />
+      <entry key="S10" value="4.76339773311621E-17" />
+      <entry key="S30" value="6.7093245208214495E-6" />
+      <entry key="S60" value="0.004381564990162957" />
+      <entry key="M2" value="0.11388716148925358" />
+      <entry key="M5" value="0.8093327546722373" />
+      <entry key="M10" value="1.5577528196761856" />
+      <entry key="M15" value="1.9379592765717588" />
+      <entry key="M30" value="2.411120025909803" />
+      <entry key="H1" value="2.6894687505765686" />
+      <entry key="H2" value="2.8404882192716863" />
+      <entry key="H4" value="2.9191532946461973" />
+      <entry key="D1" value="2.986371496288759" />
+      <entry key="W1" value="2.9980492644619323" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9463175348953569" />
-      <entry key="MS500" value="1.5741590199952793" />
-      <entry key="S2" value="4.534216213391752" />
-      <entry key="S5" value="6.295150000098516" />
-      <entry key="S10" value="7.095857042115733" />
-      <entry key="S30" value="9.766197851866501" />
-      <entry key="S60" value="15.317498073925938" />
-      <entry key="M2" value="22.230654379222727" />
-      <entry key="M5" value="31.604486129702146" />
-      <entry key="M10" value="39.69500302607446" />
-      <entry key="M15" value="44.11892338092661" />
-      <entry key="M30" value="50.05217210262788" />
-      <entry key="H1" value="53.88929749334696" />
-      <entry key="H2" value="56.20085564900587" />
-      <entry key="H4" value="57.52040691085162" />
-      <entry key="D1" value="58.73996684568309" />
-      <entry key="W1" value="58.96248672179474" />
+      <entry key="MS100" value="0.015843116871719225" />
+      <entry key="MS500" value="0.4378301784968504" />
+      <entry key="S2" value="1.470397545235241" />
+      <entry key="S5" value="3.586886848262087" />
+      <entry key="S10" value="5.512173789762543" />
+      <entry key="S30" value="9.143806301955797" />
+      <entry key="S60" value="12.23433751481384" />
+      <entry key="M2" value="15.282264399090892" />
+      <entry key="M5" value="19.64942279191563" />
+      <entry key="M10" value="22.773375811290745" />
+      <entry key="M15" value="24.214502511752027" />
+      <entry key="M30" value="25.935116029669892" />
+      <entry key="H1" value="27.013618121169248" />
+      <entry key="H2" value="30.205077933717302" />
+      <entry key="H4" value="42.73487620133649" />
+      <entry key="D1" value="89.73011915431117" />
+      <entry key="W1" value="106.7416817279268" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="2sOtjbe6q6u9jbey9jYe1OH2mqL" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Git.Branch.Popup.ShowAllRemotes": "true",
-    "Python.trabahoq.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "Erick",
-    "last_opened_file_path": "D:/mega/Drive/UFC_Itapaje/SI/IA/IA--SI",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Git.Branch.Popup.ShowAllRemotes&quot;: &quot;true&quot;,
+    &quot;Python.1_standardization.executor&quot;: &quot;Run&quot;,
+    &quot;Python.trabahoq.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;Comma-separated (CSV)_id&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;#9 on Erick&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/erick/Downloads&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\mega\Drive\UFC_Itapaje\SI\IA\IA--SI" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.1_standardization">
     <configuration name="1_standardization" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="IA--SI" />
       <option name="ENV_FILES" value="" />
@@ -223,10 +260,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.1_standardization" />
         <item itemvalue="Python.3_training_and_test_sets" />
         <item itemvalue="Python.3_Scaling_data" />
         <item itemvalue="Python.2_log_normalization" />
-        <item itemvalue="Python.1_standardization" />
       </list>
     </recent_temporary>
   </component>
@@ -245,7 +282,13 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1738338589352</updated>
-      <workItem from="1795622567768" duration="11643000" />
+      <workItem from="1795622567768" duration="13497000" />
+      <workItem from="1795650047818" duration="1265000" />
+      <workItem from="1795651924805" duration="1382000" />
+      <workItem from="1795710252660" duration="185000" />
+      <workItem from="1795710445046" duration="20995000" />
+      <workItem from="1796066370268" duration="91000" />
+      <workItem from="1796086018273" duration="2228000" />
     </task>
     <task id="LOCAL-00001" summary="resultado av1">
       <created>1738338975384</created>
@@ -296,7 +339,15 @@
       <option name="project" value="LOCAL" />
       <updated>1739361532509</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="AV2">
+      <option name="closed" value="true" />
+      <created>1795743936162</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795743936162</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -319,7 +370,20 @@
     <MESSAGE value="AV2" />
     <option name="LAST_COMMIT_MESSAGE" value="AV2" />
   </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="NONE" type="python-line">
+          <url>file://$PROJECT_DIR$/Unsupervised_Learning/unidade6/2_inertia.py</url>
+          <line>23</line>
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/IA__SI$trabahoq.coverage" NAME="trabahoq Coverage Results" MODIFIED="1795634419476" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/AV2" />
+    <SUITE FILE_PATH="coverage/IA__SI$1_standardization.coverage" NAME="1_standardization Coverage Results" MODIFIED="1795711367352" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Pre-processing/Unidade2" />
+    <SUITE FILE_PATH="coverage/IA__SI$trabahoq.coverage" NAME="trabahoq Coverage Results" MODIFIED="1795778598347" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/AV2" />
   </component>
 </project>

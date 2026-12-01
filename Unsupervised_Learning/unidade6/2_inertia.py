@@ -11,11 +11,13 @@ inertias = []
 
 for k in ks:
     # Create a KMeans instance with k clusters: model
-    model =KMeans (n_clusters=k)
+    model = KMeans(n_clusters=k)
+
     # Fit model to samples
     model.fit(samples)
 
     # Append the inertia to the list of inertias
+    print(model.inertia_)
     inertias.append(model.inertia_)
 
 # Plot ks vs inertias

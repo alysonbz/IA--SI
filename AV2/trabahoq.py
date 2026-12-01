@@ -213,7 +213,7 @@ tabela_avaliacao_k = pd.DataFrame({
 })
 print(tabela_avaliacao_k)
 
-# 5c) Plota lado a lado o gráfico do Método do Cotovelo (Inércia) e o da Silhueta
+# 5c) Plota lado a lado o gráfico do Métod do Cotovelo (Inércia) e o da Silhueta
 figura_metricas_k, eixos_metricas_k = plt.subplots(1, 2, figsize=(14, 4.5))
 
 eixos_metricas_k[0].plot(valores_k, lista_inercias, marker="o")
