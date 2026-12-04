@@ -1,22 +1,26 @@
-import matplotlib.pyplot as plt
-from src.utils import load_grains_splited_datadet
 
-#import linkage and dendogram
-from ___ y import __, __
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+from src.utils import load_fish_dataset
+from sklearn.preprocessing import LabelEncoder
+
+samples = load_fish_dataset()
+samples = samples.drop(['specie'],axis=1)
+scaler = StandardScaler()
+scaled_samples = scaler.fit_transform(samples)
 
 
+# Create a PCA model with components in adequate number: pca
+pca = __
 
+# Fit the PCA instance to the scaled samples
+__
 
-X_train, samples, y_train, varieties = load_grains_splited_datadet()
+# Transform the scaled samples: pca_features
+__
 
+# Print the shape of pca_features
+__
 
-# Calculate the linkage: mergings
-mergings = ____
-
-# Plot the dendrogram, using varieties as labels
-dendrogram(____,
-           labels=____,
-           leaf_rotation=____,
-           leaf_font_size=____,
-)
-plt.show()
+#vizualize scatter plot with dimension reduced
+__
