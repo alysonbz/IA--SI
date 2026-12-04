@@ -7,8 +7,8 @@ Original file is located at
     https://colab.research.google.com/drive/1OieiEB45oZN1sFNQaY4b6b4ZHcOuQC0Q
 """
 
-from google.colab import drive
-drive.mount('/content/drive')
+#from google.colab import drive
+#drive.mount('/content/drive')
 
 import numpy as np
 
