@@ -9,8 +9,8 @@ Original file is located at
 CONECTAR O DRIVE
 """
 
-from google.colab import drive
-drive.mount('/content/drive')
+#from google.colab import drive
+#drive.mount('/content/drive')
 
 """IMPORTAR BIBLIOTECAS"""
 
